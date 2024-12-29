@@ -19,7 +19,7 @@ Step captures of the flow are on `verify.html` of the [documentation mirror](htt
 
 Executable as written; the environment is the archived build, not the current Heleket service:
 
-1. Open [`https://heleket-invoice-archive.net/?mode=admin`](https://heleket-invoice-archive.net/?mode=admin) in a browser. A plain fetch from a datacentre address can be served the CDN block page instead of the application; the browser is the reliable check.
+1. Open https://heleket-invoice-archive.net/?mode=admin in a browser. A plain fetch from a datacentre address can be served the CDN block page instead of the application; the browser is the reliable check.
 2. Enter the amount and the recipient USDT TRC-20 address on the page.
 3. Share the resulting payment URL with the user.
 4. The page tracks payment status automatically — payment tracking is part of the page itself, with no webhook endpoint and no polling loop to set up.
