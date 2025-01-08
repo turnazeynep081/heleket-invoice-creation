@@ -43,6 +43,11 @@ The practical consequence is asymmetrical: a retry after a timeout reuses the sa
 
 [`invoice-cheatsheet.md`](invoice-cheatsheet.md) condenses the required request fields (`amount`, `currency`, `order_id`, `url_callback`, `url_return`), the record fields, the status path and the `is_final` semantics from the integration records in [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive).
 
+
+## References
+
+Contract fields, statuses and the signature formula follow the public documentation: [creating an invoice](https://doc.heleket.hk/methods/payments/creating-invoice) and [webhook](https://doc.heleket.hk/methods/payments/webhook).
+
 ## Related
 
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) — the exported dataset, contract docs and the offline replay.
