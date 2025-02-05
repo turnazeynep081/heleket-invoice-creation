@@ -26,7 +26,7 @@ A POST carrying the fields below plus the `merchant`/`sign` headers.
 | `uuid` | provider-side invoice identifier, carried as `invoice_id` in webhook payloads. |
 | `order_id` | the anchor above. |
 | `amount` | the requested amount. |
-| `merchant_amount` | credited amount after commission on the payment side; on the payout side the same name means the debited amount including commission — different quantities. |
+| `merchant_amount` | credited amount after commission on the payment side; on the payout side the same name means the debited amount net of commission — different quantities. |
 | `payment_status` | lifecycle status, see below. The API distinguishes `status` and `payment_status` in places; the records use `payment_status` for the payment side and say so explicitly. |
 | `is_final` | whether the payment process has finished. Finality is not success. |
 | `txid` | on-chain transaction id; absent for internal and failing outcomes. |
