@@ -1,6 +1,6 @@
 # heleket-invoice-creation
 
-Invoice creation on the Heleket contract as the 2024 build did it, recorded from the archived environment at [`https://heleket-invoice-archive.net/?mode=admin`](https://heleket-invoice-archive.net/?mode=admin) (checked 14 December 2026): the form and the `?mode=admin` entry, the required fields, the `order_id` reuse property, the 0.5 USDT TRC-20 minimum, expiry and the late-payment path. The invoice form runs without an account, without API keys and without KYC in the archived flow.
+Invoice creation on the Heleket contract as the 2024 build did it, recorded from the archived environment at [`https://heleket-invoice-archive.net/?mode=admin`](https://heleket-invoice-archive.net/?mode=admin) (checked 14 December 2026): the form and the `?mode=admin` entry, the required fields, the `order_id` reuse property, the 0.5 USDT TRC-20 minimum of the 2024 contract — the form itself, measured on 14 December 2026, takes 1 to 50 000 USDT — expiry and the late-payment path. The invoice form runs without an account, without API keys and without KYC in the archived flow.
 
 ## How to create a Heleket invoice without an account
 
@@ -11,7 +11,7 @@ What the form does:
 - The card takes an amount and produces a payment URL. The query string is a base64 token of the form `base64("<amount>|<expiry epoch>")`, regenerated on each click: `15.00` becomes `MTUuMDB8MTc5NzIwNDYwOA`, so the link is `https://heleket-invoice-archive.net/?MTUuMDB8MTc5NzIwNDYwOA`.
 - The payment page behind the link carries a token selector (USDT), a network selector (TRON, TRC-20) and a four-hour countdown, *Time remaining for receive*, which drops to *Payment time has expired* once it runs out.
 - No account, no API keys, no merchant object behind the form. The `order_id` and `url_callback` fields exist on the API contract the integration used, not in the browser form; records created through the form carry no merchant-side reference of their own.
-- The 0.5 USDT floor on TRC-20 comes from the contract's own minimum rather than the client: an amount below it was rejected before an invoice existed.
+- The 0.5 USDT floor on TRC-20 comes from the contract's own minimum rather than the client: an amount below it was rejected before an invoice existed. That floor is the 2024 contract's — measured on 14 December 2026 the form takes 1 to 50 000 USDT.
 
 Step captures of the flow are on `verify.html` of the [documentation mirror](https://github.com/turnazeynep081/heleket-invoice-archive-docs); the API-side field semantics are in [`invoice-cheatsheet.md`](invoice-cheatsheet.md) here.
 
