@@ -12,7 +12,7 @@ A POST carrying the fields below plus the `merchant`/`sign` headers.
 
 | Field | What the records show |
 | --- | --- |
-| `amount` | decimal amount, for example `15.00`. The 0.5 USDT floor on TRC-20 is the contract's own minimum; an amount below it was rejected before an invoice existed. |
+| `amount` | decimal amount, for example `15.00`. The 0.5 USDT floor on TRC-20 is the contract's own minimum; an amount below it was rejected before an invoice existed. The floor is the 2024 contract's — measured on 14 December 2026 the form takes 1 to 50 000 USDT. |
 | `currency` | the currency of the amount; `USDT` in every exported record. |
 | `order_id` | merchant-side order reference, unique per merchant, the idempotency anchor of the flow: repeating it returns the existing invoice instead of a second one. |
 | `url_callback` | the POST target for payment events. Without it the worker never hears about the payment, and the build has no status page for the invoice. |
