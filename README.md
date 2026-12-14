@@ -73,7 +73,6 @@ Contract fields, statuses and the signature formula follow the public documentat
 ## Related
 - [heleket-duplicate-webhooks](https://github.com/turnazeynep081/heleket-duplicate-webhooks) — the resend and fresh-duplicate case, with the crash-after-claim walkthrough.
 
-
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) — the exported dataset, contract docs and the offline replay.
 - [legacy-heleket-gateway](https://github.com/turnazeynep081/legacy-heleket-gateway) — the 2024 build's differences against the 2025 contract and the liveness notes.
 - [heleket-invoice-archive-docs](https://github.com/turnazeynep081/heleket-invoice-archive-docs) — static mirror pages of the same notes, including the step captures.
