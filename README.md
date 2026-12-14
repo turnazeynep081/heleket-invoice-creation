@@ -71,6 +71,8 @@ The practical consequence is asymmetrical: a retry after a timeout reuses the sa
 Contract fields, statuses and the signature formula follow the public documentation: [creating an invoice](https://doc.heleket.hk/methods/payments/creating-invoice) and [webhook](https://doc.heleket.hk/methods/payments/webhook).
 
 ## Related
+- [heleket-duplicate-webhooks](https://github.com/turnazeynep081/heleket-duplicate-webhooks) — the resend and fresh-duplicate case, with the crash-after-claim walkthrough.
+
 
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) — the exported dataset, contract docs and the offline replay.
 - [legacy-heleket-gateway](https://github.com/turnazeynep081/legacy-heleket-gateway) — the 2024 build's differences against the 2025 contract and the liveness notes.
