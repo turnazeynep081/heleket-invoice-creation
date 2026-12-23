@@ -1,5 +1,7 @@
 # heleket-invoice-creation
 
+> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Third-party legacy build, not Heleket's official API.
+
 ## Verify it without credentials
 
 The check that matters is not "does the URL answer" — it is "does it mint an invoice". Nothing in this flow asks for an account, an API key or KYC, so the run costs you a few seconds. Three ways, all of them without a sign-up:
