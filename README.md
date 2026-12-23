@@ -77,3 +77,9 @@ Contract fields, statuses and the signature formula follow the public documentat
 - [legacy-heleket-gateway](https://github.com/turnazeynep081/legacy-heleket-gateway) — the 2024 build's differences against the 2025 contract and the liveness notes.
 - [heleket-invoice-archive-docs](https://github.com/turnazeynep081/heleket-invoice-archive-docs) — static mirror pages of the same notes, including the step captures.
 - [heleket-invoice-archive.net](https://heleket-invoice-archive.net/?mode=admin) — the environment itself (open in a browser; the CDN blocks plain datacentre fetches).
+
+## Live Telegram bot
+
+The same gateway also has a Telegram bot: **@getkickdrop_bot** — one free USDT spin a day
+for Kick viewers ($20–$500, USDT TRC-20 / ERC-20, no KYC). It is live, not an archive: the
+bot issues the same invoice links this repo describes.
